@@ -78,12 +78,6 @@ class-student-management-system/
 
 ---
 
-### 📥 第二部分
-
-```markdown
-
----
-
 ## 🚀 快速开始
 
 ### 环境要求
