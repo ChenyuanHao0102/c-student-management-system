@@ -1,4 +1,4 @@
-🎓 班级学生信息管理系统 (Class Student Management System)
+#🎓 班级学生信息管理系统 (Class Student Management System)
 
 <p align="center">
   <img src="https://img.shields.io/badge/Language-C-blue.svg" alt="Language">
@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License">
 </p>
 
-📌 目录 (Table of Contents)
+#📌 目录 (Table of Contents)
 
 · 📖 项目简介
 · 👨‍💻 作者信息
@@ -23,7 +23,7 @@
 
 ---
 
-📖 项目简介
+#📖 项目简介
 
 这是一个基于 纯 C 语言 从零开始编写的控制台班级学生信息管理系统。
 
@@ -33,9 +33,9 @@
 
 ---
 
-👨‍💻 作者信息
+#👨‍💻 作者信息
 
-· Author: Chenyuan Hao
+#· Author: Chenyuan Hao
 · University: Fudan University (复旦大学)
 · Major: 计算机科学与技术 (或其他相关专业)
 · Date: 2026-12-12
@@ -43,7 +43,7 @@
 
 ---
 
-✨ 核心功能拆解
+#✨ 核心功能拆解
 
 本系统采用菜单驱动交互，功能涵盖了日常班级管理的多个核心维度：
 
@@ -65,7 +65,7 @@
 
 ---
 
-🛠️ 技术亮点与架构设计
+#🛠️ 技术亮点与架构设计
 
 在实现过程中，除了基础的功能堆砌，本项目重点考虑了代码的执行效率与可维护性：
 
@@ -81,7 +81,7 @@
 
 ---
 
-📂 项目结构
+#📂 项目结构
 
 目前项目采用单文件架构，便于初学者阅读与直接编译：
 
@@ -119,7 +119,7 @@ class-student-management-system/
 
 ---
 
-💻 交互指南与演示
+#💻 交互指南与演示
 
 程序启动后，将首先引导您完成初始化工作，随后进入主功能菜单。典型的交互流程如下：
 
@@ -189,7 +189,7 @@ A: 因为一个 Student 结构体包含多个数组和浮点数，占据内存�
 
 ---
 
-🙏 致谢
+#🙏 致谢
 
 · 感谢复旦大学 C 语言课程老师的悉心指导。
 · 感谢 Stack Overflow 以及 CSDN 上提供解决思路的各位前辈。
